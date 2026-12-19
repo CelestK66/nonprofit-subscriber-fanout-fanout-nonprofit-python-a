@@ -1,0 +1,19 @@
+# nonprofit-subscriber-fanout-fanout-nonprofit-python-a
+
+> Queue per-subscriber nonprofit notifications with repeatable campaign identifiers.
+
+## What this repository proves
+
+User outcome: A typed notification service that queues distinct recipient messages with stable replay identifiers.
+Use case: nonprofit-notification-fanout
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc/v1/queue/publish`
+
+Infrai capabilities used: queue.publish
+Runnable entry points: see README.md
+Verification sources: `test_receipt_fanout.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
